@@ -2,15 +2,8 @@ import abc
 import dataclasses
 import datetime
 
-
-class ConversaoRegistro:
-    """Registro de uma conversão realizada"""
-    
-    def __str__(self):
-        return 
-
 class Conversor():
-    """Classe base abstrata para todos os conversores"""
+    """Classe base geral para todos os conversores"""
     
     
     def converter(self,valor,de,para):
